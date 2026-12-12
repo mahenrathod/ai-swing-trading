@@ -1,4 +1,4 @@
 anaconda_projects/
-.env/
+.env
 .DS_Store/
 __pycache__/
